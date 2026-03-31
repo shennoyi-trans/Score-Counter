@@ -1,0 +1,20 @@
+{
+  "productName": "积分计数器",
+  "version": "0.1.0",
+  "identifier": "com.score-counter.app",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "积分计数器",
+        "width": 480,
+        "height": 300,
+        "resizable": true,
+        "center": true
+      }
+    ]
+  }
+}
